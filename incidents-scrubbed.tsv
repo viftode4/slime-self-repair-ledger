@@ -1,0 +1,615 @@
+# SLIME self-repair incident ledger, scrubbed public export. Columns: UTC time, kind, unit (pseudonym), owner (pseudonym unless a lane name), state, opened_at for outcome rows. Names and paths removed. Made by SLIME
+2026-12-02T20:32:11Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-02T20:32:11Z	open	unit-4377187f	one	FAILED	
+2026-12-02T20:32:11Z	open	unit-1070ba36	-	FAILED	
+2026-12-02T20:32:11Z	open	unit-55901310	kaggle	FAILED	
+2026-12-02T20:32:11Z	open	unit-30053c3f	kaggle	FAILED	
+2026-12-02T20:32:11Z	open	unit-d363f7c6	kaggle	FAILED	
+2026-12-02T20:32:11Z	open	unit-f92c196d	live	FAILED	
+2026-12-02T20:32:11Z	open	unit-766413d1	-	FAILED	
+2026-12-02T20:32:11Z	open	unit-2b69eb73	-	FAILED	
+2026-12-02T20:32:11Z	open	unit-807e901a	-	FAILED	
+2026-12-02T20:32:11Z	open	unit-8aac6b2c	owner-879cc67a	FAILED	
+2026-12-02T20:32:27Z	close	unit-1070ba36	-	repaired-before-ledger	
+2026-12-02T20:32:27Z	close	unit-766413d1	-	repaired-before-ledger	
+2026-12-02T20:32:27Z	close	unit-2b69eb73	-	repaired-before-ledger	
+2026-12-02T20:32:27Z	close	unit-807e901a	-	repaired-before-ledger	
+2026-12-02T20:37:15Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-02T20:47:11Z	close	unit-f92c196d	live	repaired	
+2026-12-02T20:41:20Z	correct-repair-time	unit-1ebcc2e2	community	2026-12-02T20:37:15Z	
+2026-12-02T20:54:01Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-02T20:54:01Z	open	unit-d8564d08	system	FAILED	
+2026-12-02T20:54:01Z	close	unit-4377187f	one	stopped	
+2026-12-02T20:54:01Z	close	unit-55901310	kaggle	job	
+2026-12-02T20:54:01Z	close	unit-30053c3f	kaggle	job	
+2026-12-02T20:54:01Z	close	unit-d363f7c6	kaggle	job	
+2026-12-02T20:54:01Z	close	unit-8aac6b2c	owner-879cc67a	job	
+2026-12-02T20:57:13Z	close	unit-d8564d08	system	repaired	
+2026-12-02T21:07:30Z	open	unit-d6caf4c9	upstream	FAILED	
+2026-12-02T20:39:41Z	outcome	unit-f92c196d	live	outcome-json	2026-12-02T20:32:11Z
+2026-12-02T21:12:03Z	outcome	unit-d8564d08	unknown	outcome-json	2026-12-02T20:54:01Z
+2026-12-02T21:15:49Z	close	unit-d6caf4c9	upstream	repaired	
+2026-12-02T21:20:28Z	outcome	unit-d6caf4c9	unknown	outcome-json	2026-12-02T21:07:30Z
+2026-12-02T21:21:11Z	outcome	unit-d6caf4c9	unknown	outcome-json	2026-12-02T21:07:30Z
+2026-12-02T21:23:19Z	open	unit-91ebf51c	live	FAILED	
+2026-12-02T21:23:19Z	open	unit-05f8a765	system	FAILED	
+2026-12-02T21:23:37Z	close	unit-91ebf51c	live	repaired	
+2026-12-02T21:24:10Z	outcome	unit-05f8a765	live	outcome-json	2026-12-02T21:23:19Z
+2026-12-02T21:29:34Z	outcome	unit-91ebf51c	live	outcome-json	2026-12-02T21:23:19Z
+2026-12-02T21:33:38Z	close	unit-05f8a765	system	repaired	
+2026-12-02T21:37:15Z	outcome	unit-1ebcc2e2	elsewhere	outcome-json	2026-12-02T20:54:01Z
+2026-12-02T21:52:19Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-02T22:23:33Z	open	unit-6323df42	system	FAILED	
+2026-12-02T22:55:21Z	outcome	unit-6323df42	prior-runner	outcome-json	2026-12-02T22:23:33Z
+2026-12-02T22:55:59Z	outcome	unit-6323df42	elsewhere	outcome-json	2026-12-02T22:23:33Z
+2026-12-02T23:01:10Z	close	unit-6323df42	system	repaired	
+2026-12-03T00:23:43Z	open	unit-1709656f	system	FAILED	
+2026-12-03T00:33:43Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-03T00:33:38Z	close	unit-1709656f	system	repaired	
+2026-12-03T00:35:08Z	outcome	unit-f129fdd0	elsewhere	outcome-json	2026-12-03T00:33:43Z
+2026-12-03T00:35:08Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-03T01:03:44Z	open	unit-6323df42	system	FAILED	
+2026-12-03T01:21:20Z	close	unit-6323df42	system	repaired	
+2026-12-03T02:13:46Z	open	unit-6323df42	system	FAILED	
+2026-12-03T02:21:24Z	close	unit-6323df42	system	repaired	
+2026-12-03T03:03:49Z	open	unit-6323df42	system	FAILED	
+2026-12-03T03:13:49Z	open	unit-65abc873	system	FULL	
+2026-12-03T03:23:52Z	close	unit-65abc873	system	repaired	
+2026-12-03T03:38:42Z	outcome	unit-6323df42	elsewhere	outcome-json	2026-12-03T03:03:49Z
+2026-12-03T03:43:42Z	close	unit-6323df42	system	repaired	
+2026-12-03T11:54:25Z	open	unit-6323df42	system	FAILED	
+2026-12-03T12:04:04Z	close	unit-6323df42	system	repaired	
+2026-12-03T12:24:26Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-03T12:32:18Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-03T13:14:26Z	open	unit-6323df42	system	FAILED	
+2026-12-03T13:24:11Z	close	unit-6323df42	system	repaired	
+2026-12-03T13:34:26Z	open	unit-6323df42	system	FAILED	
+2026-12-03T13:44:11Z	close	unit-6323df42	system	repaired	
+2026-12-03T13:54:26Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-03T14:04:29Z	open	unit-686f90e0	live	FAILED	
+2026-12-03T14:04:29Z	open	unit-d6caf4c9	upstream	FAILED	
+2026-12-03T14:07:21Z	outcome	unit-d6caf4c9	unknown	outcome-json	2026-12-03T14:04:29Z
+2026-12-03T14:13:57Z	close	unit-686f90e0	live	repaired	
+2026-12-03T14:07:22Z	close	unit-d6caf4c9	upstream	repaired	
+2026-12-03T14:13:53Z	outcome	unit-686f90e0	live	outcome-json	2026-12-03T14:04:29Z
+2026-12-03T14:19:36Z	outcome	unit-1ebcc2e2	owner-bb349f26	outcome-json	2026-12-03T13:54:26Z
+2026-12-03T14:23:51Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-03T14:34:30Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-03T14:37:30Z	outcome	unit-f129fdd0	unknown	outcome-json	2026-12-03T14:34:30Z
+2026-12-03T14:44:28Z	open	unit-6323df42	system	FAILED	
+2026-12-03T14:37:30Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-03T14:51:46Z	close	unit-6323df42	system	repaired	
+2026-12-03T15:24:28Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-03T16:04:29Z	open	unit-fe1630ba	hunt7	FAILED	
+2026-12-03T16:10:08Z	close	unit-fe1630ba	hunt7	repaired	
+2026-12-03T16:17:05Z	outcome	unit-1ebcc2e2	unknown	outcome-json	2026-12-03T15:24:28Z
+2026-12-03T16:28:54Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-03T16:17:05Z	correct-repair-time	unit-1ebcc2e2	community	2026-12-03T16:28:54Z	
+2026-12-03T16:39:21Z	open	unit-fe1630ba	hunt7	FAILED	
+2026-12-03T16:40:04Z	close	unit-fe1630ba	hunt7	repaired	
+2026-12-03T18:59:38Z	open	unit-686f90e0	live	FAILED	
+2026-12-03T19:05:43Z	outcome	unit-686f90e0	live	outcome-json	2026-12-03T18:59:38Z
+2026-12-03T19:05:01Z	close	unit-686f90e0	live	repaired	
+2026-12-03T19:39:38Z	open	unit-6323df42	system	FAILED	
+2026-12-03T19:46:59Z	close	unit-6323df42	system	repaired	
+2026-12-03T20:29:39Z	open	unit-1781d5f4	system	FAILED	
+2026-12-03T20:33:47Z	close	unit-1781d5f4	system	repaired	
+2026-12-03T22:09:42Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-03T22:19:42Z	open	unit-6323df42	system	FAILED	
+2026-12-03T22:27:12Z	close	unit-6323df42	system	repaired	
+2026-12-04T11:49:57Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-04T14:30:10Z	open	unit-6323df42	system	FAILED	
+2026-12-04T14:38:16Z	close	unit-6323df42	system	repaired	
+2026-12-04T18:40:20Z	open	unit-6323df42	system	FAILED	
+2026-12-04T18:48:33Z	close	unit-6323df42	system	repaired	
+2026-12-04T20:20:22Z	open	unit-6323df42	system	FAILED	
+2026-12-04T20:28:41Z	close	unit-6323df42	system	repaired	
+2026-12-04T08:47:31Z	outcome	unit-f129fdd0	elsewhere	outcome-json	2026-12-03T22:09:42Z
+2026-12-04T08:47:31Z	outcome	unit-f129fdd0	elsewhere	outcome-json	2026-12-03T22:09:42Z
+2026-12-04T22:20:25Z	open	unit-6323df42	system	FAILED	
+2026-12-04T22:28:49Z	close	unit-6323df42	system	repaired	
+2026-12-04T23:00:28Z	open	unit-6323df42	system	FAILED	
+2026-12-04T23:18:04Z	close	unit-6323df42	system	repaired	
+2026-12-05T00:40:30Z	open	unit-6323df42	system	FAILED	
+2026-12-05T00:50:30Z	open	unit-65abc873	system	FULL	
+2026-12-05T00:58:11Z	close	unit-6323df42	system	repaired	
+2026-12-05T01:00:32Z	close	unit-65abc873	system	repaired	
+2026-12-05T01:40:34Z	open	unit-6323df42	system	FAILED	
+2026-12-05T03:08:20Z	close	unit-6323df42	system	repaired	
+2026-12-05T03:13:55Z	outcome	unit-6323df42	elsewhere	outcome-json	2026-12-05T01:40:34Z
+2026-12-05T19:41:11Z	open	unit-40f76810	system	FAILED	
+2026-12-05T19:49:30Z	close	unit-40f76810	system	repaired	
+2026-12-05T20:11:11Z	open	unit-6323df42	system	FAILED	
+2026-12-05T20:20:17Z	close	unit-6323df42	system	repaired	
+2026-12-05T20:31:11Z	open	unit-6323df42	system	FAILED	
+2026-12-05T20:50:18Z	close	unit-6323df42	system	repaired	
+2026-12-05T21:01:13Z	open	unit-6323df42	system	FAILED	
+2026-12-05T21:39:44Z	close	unit-6323df42	system	repaired	
+2026-12-05T21:51:14Z	open	unit-6323df42	system	FAILED	
+2026-12-05T21:59:44Z	close	unit-6323df42	system	repaired	
+2026-12-06T00:41:19Z	open	unit-6323df42	system	FAILED	
+2026-12-06T00:51:19Z	open	unit-65abc873	system	FULL	
+2026-12-06T01:21:22Z	close	unit-65abc873	system	repaired	
+2026-12-06T03:30:00Z	outcome	unit-6323df42	fg-copy	outcome-json	2026-12-06T00:41:19Z
+2026-12-06T03:30:14Z	close	unit-6323df42	system	repaired	
+2026-12-06T06:41:32Z	open	unit-6323df42	system	FAILED	
+2026-12-06T07:12:37Z	outcome	unit-6323df42	kaggle	outcome-json	2026-12-06T06:41:32Z
+2026-12-06T07:13:47Z	outcome	unit-6323df42	owner-be379a30	outcome-json	2026-12-06T06:41:32Z
+2026-12-06T07:13:54Z	outcome	unit-6323df42	owner-f25464b6	outcome-json	2026-12-06T06:41:32Z
+2026-12-06T07:17:33Z	close	unit-6323df42	system	repaired	
+2026-12-06T07:41:34Z	open	unit-f2a7efc2	fg-copy	FAILED	
+2026-12-06T07:41:34Z	open	unit-acaaae75	fg-copy	FAILED	
+2026-12-06T07:42:29Z	outcome	unit-6323df42	kaggle	outcome-json	2026-12-06T06:41:32Z
+2026-12-06T07:51:23Z	close	unit-acaaae75	fg-copy	repaired	
+2026-12-06T08:11:00Z	close	unit-f2a7efc2	fg-copy	repaired	
+2026-12-06T10:31:40Z	open	unit-6323df42	system	FAILED	
+2026-12-06T10:37:50Z	close	unit-6323df42	system	repaired	
+2026-12-06T11:31:43Z	open	unit-6323df42	system	FAILED	
+2026-12-06T11:38:00Z	close	unit-6323df42	system	repaired	
+2026-12-06T12:21:45Z	open	unit-6323df42	system	FAILED	
+2026-12-06T12:31:45Z	open	unit-65abc873	system	FULL	
+2026-12-06T12:41:48Z	close	unit-65abc873	system	repaired	
+2026-12-06T12:58:07Z	outcome	unit-6323df42	kaggle	outcome-json	2026-12-06T12:21:45Z
+2026-12-06T12:58:07Z	close	unit-6323df42	system	repaired	
+2026-12-06T13:11:47Z	open	unit-6323df42	system	FAILED	
+2026-12-06T13:18:40Z	outcome	unit-6323df42	fg-copy	outcome-json	2026-12-06T13:11:47Z
+2026-12-06T13:18:40Z	close	unit-6323df42	system	repaired	
+2026-12-06T14:31:47Z	open	unit-65abc873	system	FULL	
+2026-12-06T14:41:50Z	open	unit-e2a9712e	system	FAILED	
+2026-12-06T14:41:50Z	open	unit-6323df42	system	FAILED	
+2026-12-06T14:41:53Z	close	unit-65abc873	system	repaired	
+2026-12-06T14:51:48Z	open	unit-65abc873	system	FULL	
+2026-12-06T14:48:46Z	close	unit-6323df42	system	repaired	
+2026-12-06T15:01:52Z	close	unit-65abc873	system	repaired	
+2026-12-06T15:13:47Z	close	unit-e2a9712e	system	repaired	
+2026-12-06T15:51:50Z	open	unit-6323df42	system	FAILED	
+2026-12-06T15:51:49Z	open	unit-65abc873	system	FULL	
+2026-12-06T16:01:50Z	open	unit-97ebd74d	system	FAILED	
+2026-12-06T15:58:47Z	close	unit-6323df42	system	repaired	
+2026-12-06T16:21:53Z	close	unit-65abc873	system	repaired	
+2026-12-06T16:32:42Z	outcome	unit-97ebd74d	kaggle	outcome-json	2026-12-06T16:01:50Z
+2026-12-06T16:32:42Z	outcome	unit-97ebd74d	fg-copy	outcome-json	2026-12-06T16:01:50Z
+2026-12-06T16:32:52Z	outcome	unit-97ebd74d	elsewhere	outcome-json	2026-12-06T16:01:50Z
+2026-12-06T16:32:56Z	outcome	unit-97ebd74d	elsewhere	outcome-json	2026-12-06T16:01:50Z
+2026-12-06T16:32:42Z	outcome	unit-97ebd74d	fg-copy	outcome-json	2026-12-06T16:01:50Z
+2026-12-06T16:32:42Z	close	unit-97ebd74d	system	repaired	
+2026-12-06T17:21:51Z	open	unit-65abc873	system	FULL	
+2026-12-06T17:31:52Z	open	unit-6323df42	system	FAILED	
+2026-12-06T17:41:54Z	close	unit-65abc873	system	repaired	
+2026-12-06T17:38:52Z	close	unit-6323df42	system	repaired	
+2026-12-06T18:01:53Z	open	unit-fe1630ba	hunt7	FAILED	
+2026-12-06T18:10:01Z	close	unit-fe1630ba	hunt7	repaired	
+2026-12-06T18:31:52Z	open	unit-65abc873	system	FULL	
+2026-12-06T18:41:54Z	close	unit-65abc873	system	repaired	
+2026-12-06T18:51:54Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-06T18:54:28Z	outcome	unit-1ebcc2e2	fg-copy	outcome-json	2026-12-06T18:51:54Z
+2026-12-06T18:54:28Z	outcome	unit-1ebcc2e2	elsewhere	outcome-json	2026-12-06T18:51:54Z
+2026-12-06T20:11:56Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-06T20:45:43Z	outcome	unit-f129fdd0	elsewhere	outcome-json	2026-12-06T20:11:56Z
+2026-12-06T20:45:43Z	outcome	unit-f129fdd0	fg-copy	outcome-json	2026-12-06T20:11:56Z
+2026-12-06T20:45:43Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-06T22:11:59Z	open	unit-65abc873	system	FULL	
+2026-12-06T22:51:32Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-06T22:11:59Z
+2026-12-06T22:52:05Z	close	unit-65abc873	system	repaired	
+2026-12-06T23:02:03Z	open	unit-d6caf4c9	upstream	FAILED	
+2026-12-06T23:12:44Z	outcome	unit-d6caf4c9	unknown	outcome-json	2026-12-06T23:02:03Z
+2026-12-06T23:32:07Z	open	unit-28517c57	owner-e89a10d4	FAILED	
+2026-12-06T23:51:23Z	outcome	unit-d6caf4c9	fg-copy	outcome-json	2026-12-06T23:02:03Z
+2026-12-06T23:51:23Z	close	unit-d6caf4c9	upstream	repaired	
+2026-12-07T00:02:02Z	open	unit-65abc873	system	FULL	
+2026-12-07T00:07:22Z	outcome	unit-28517c57	fg-copy	outcome-json	2026-12-06T23:32:07Z
+2026-12-07T00:07:22Z	close	unit-28517c57	owner-e89a10d4	repaired	
+2026-12-07T00:12:07Z	close	unit-65abc873	system	repaired	
+2026-12-07T01:41:57Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-07T02:22:05Z	open	unit-65abc873	system	FULL	
+2026-12-07T02:52:32Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-07T02:22:05Z
+2026-12-07T03:05:23Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-07T02:22:05Z
+2026-12-07T03:12:10Z	close	unit-65abc873	system	repaired	
+2026-12-07T04:02:10Z	open	unit-65abc873	system	FULL	
+2026-12-07T04:22:11Z	open	unit-6323df42	system	FAILED	
+2026-12-07T04:35:23Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-07T04:02:10Z
+2026-12-07T04:36:41Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-07T04:02:10Z
+2026-12-07T04:42:13Z	close	unit-65abc873	system	repaired	
+2026-12-07T04:39:34Z	close	unit-6323df42	system	repaired	
+2026-12-07T10:52:29Z	open	unit-6323df42	system	FAILED	
+2026-12-07T11:00:09Z	close	unit-6323df42	system	repaired	
+2026-12-07T12:32:31Z	open	unit-f9683a54	system	FAILED	
+2026-12-07T13:00:08Z	close	unit-f9683a54	system	repaired	
+2026-12-07T16:42:38Z	open	unit-0f9c5761	system	FAILED	
+2026-12-07T16:42:38Z	open	unit-6323df42	system	FAILED	
+2026-12-07T16:50:40Z	close	unit-0f9c5761	system	repaired	
+2026-12-07T17:02:40Z	open	unit-8d28e3d8	system	FAILED	
+2026-12-07T17:12:39Z	open	unit-0f9c5761	system	FAILED	
+2026-12-07T17:12:01Z	close	unit-8d28e3d8	system	repaired	
+2026-12-07T17:20:01Z	close	unit-0f9c5761	system	repaired	
+2026-12-07T17:26:30Z	outcome	unit-6323df42	elsewhere	outcome-json	2026-12-07T16:42:38Z
+2026-12-07T17:31:23Z	close	unit-6323df42	system	repaired	
+2026-12-07T17:46:24Z	outcome	unit-6323df42	kaggle	outcome-json	2026-12-07T16:42:38Z
+2026-12-07T18:02:46Z	open	unit-6323df42	system	FAILED	
+2026-12-07T18:08:41Z	close	unit-6323df42	system	repaired	
+2026-12-07T18:42:43Z	open	unit-f832227c	system	FAILED	
+2026-12-07T18:42:43Z	open	unit-6323df42	system	FAILED	
+2026-12-07T18:49:13Z	close	unit-6323df42	system	repaired	
+2026-12-07T19:02:47Z	open	unit-6323df42	system	FAILED	
+2026-12-07T18:55:23Z	close	unit-f832227c	system	repaired	
+2026-12-07T19:22:30Z	close	unit-6323df42	system	repaired	
+2026-12-07T22:22:52Z	open	unit-9106e9ef	system	FAILED	
+2026-12-07T22:30:06Z	close	unit-9106e9ef	system	repaired	
+2026-12-07T22:42:45Z	open	unit-ae35909a	system	FAILED	
+2026-12-07T22:44:50Z	close	unit-ae35909a	system	repaired	
+2026-12-07T23:52:48Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-09T13:35:45Z	outcome	unit-f129fdd0	owner-79a54787	outcome-json	2026-12-07T23:52:48Z
+2026-12-09T13:43:57Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-06T18:39:58Z	correct-repair-time	unit-e2a9712e	system	2026-12-06T15:13:47Z	
+2026-12-06T18:39:58Z	outcome	unit-e2a9712e	unknown	outcome-json	2026-12-06T14:41:50Z
+2026-12-09T16:15:14Z	open	unit-1ac8b272	main	FAILED	
+2026-12-09T16:24:33Z	outcome	unit-1ac8b272	main	outcome-json	2026-12-09T16:15:14Z
+2026-12-09T16:25:16Z	open	unit-6323df42	system	FAILED	
+2026-12-09T16:19:42Z	close	unit-1ac8b272	main	repaired	
+2026-12-09T16:27:24Z	outcome	unit-6323df42	system	outcome-json	2026-12-09T16:25:16Z
+2026-12-09T16:32:24Z	close	unit-6323df42	system	repaired	
+2026-12-09T19:45:32Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-09T19:54:02Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-09T20:05:34Z	open	unit-adf1af41	system	FAILED	
+2026-12-09T20:15:34Z	open	unit-4af18cdd	system	FAILED	
+2026-12-09T20:39:35Z	close	unit-adf1af41	system	repaired	
+2026-12-09T20:41:48Z	close	unit-4af18cdd	system	repaired	
+2026-12-09T21:35:39Z	open	unit-fd83700b	system	FAILED	
+2026-12-09T22:05:01Z	close	unit-fd83700b	system	repaired	
+2026-12-09T22:25:40Z	open	unit-adf1af41	system	FAILED	
+2026-12-09T22:35:39Z	open	unit-6323df42	system	FAILED	
+2026-12-09T22:32:08Z	outcome	unit-adf1af41	owner-57de4cf4	outcome-json	2026-12-09T22:25:40Z
+2026-12-09T22:35:51Z	close	unit-adf1af41	system	repaired	
+2026-12-09T22:32:08Z	correct-repair-time	unit-adf1af41	system	2026-12-09T22:35:51Z	
+2026-12-09T22:51:37Z	close	unit-6323df42	system	repaired	
+2026-12-09T20:39:35Z	outcome	unit-adf1af41	unknown	outcome-json	2026-12-09T20:05:34Z
+2026-12-10T00:25:41Z	open	unit-65abc873	system	FULL	
+2026-12-10T00:45:44Z	close	unit-65abc873	system	repaired	
+2026-12-10T01:35:44Z	open	unit-65abc873	system	FULL	
+2026-12-10T01:45:45Z	close	unit-65abc873	system	repaired	
+2026-12-10T02:45:47Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-10T02:48:01Z	outcome	unit-1ebcc2e2	automatic	outcome-json	2026-12-10T02:45:47Z
+2026-12-10T03:25:47Z	open	unit-65abc873	system	FULL	
+2026-12-10T03:23:56Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-10T02:48:01Z	correct-repair-time	unit-1ebcc2e2	community	2026-12-10T03:23:56Z	
+2026-12-10T05:05:50Z	open	unit-dea2f7f5	kaggle	FAILED	
+2026-12-10T05:25:09Z	close	unit-dea2f7f5	kaggle	repaired	
+2026-12-10T05:35:51Z	open	unit-e2a9712e	system	FAILED	
+2026-12-10T06:30:40Z	close	unit-65abc873	system	repaired	
+2026-12-10T06:30:40Z	outcome	unit-65abc873	system	outcome-json	2026-12-10T03:25:47Z
+2026-12-10T07:20:39Z	open	unit-65abc873	system	FULL	
+2026-12-10T07:22:01Z	close	unit-65abc873	system	repaired	
+2026-12-10T06:32:45Z	outcome	unit-e2a9712e	system	outcome-json	2026-12-10T05:35:51Z
+2026-12-10T07:36:39Z	open	unit-65abc873	system	FULL	
+2026-12-10T07:39:54Z	close	unit-65abc873	system	repaired	
+2026-12-10T08:09:53Z	open	unit-65abc873	system	FULL	
+2026-12-10T08:11:41Z	close	unit-65abc873	system	repaired	
+2026-12-10T08:11:41Z	outcome	unit-65abc873	system	outcome-json	2026-12-10T08:09:53Z
+2026-12-10T08:31:40Z	open	unit-65abc873	system	FULL	
+2026-12-10T09:21:44Z	open	unit-f0a43a25	system	FAILED	
+2026-12-10T09:47:49Z	outcome	unit-f0a43a25	system	outcome-json	2026-12-10T09:21:44Z
+2026-12-10T09:51:46Z	close	unit-65abc873	system	repaired	
+2026-12-10T09:47:31Z	close	unit-f0a43a25	system	repaired	
+2026-12-10T09:51:38Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-10T08:31:40Z
+2026-12-10T10:01:44Z	open	unit-65abc873	system	FULL	
+2026-12-10T10:08:06Z	close	unit-65abc873	system	repaired	
+2026-12-10T10:07:58Z	outcome	unit-65abc873	system	outcome-json	2026-12-10T10:01:44Z
+2026-12-10T10:48:43Z	open	unit-998581d7	system	SILENT	
+2026-12-10T10:48:43Z	open	unit-bfc239fb	system	FAILED	
+2026-12-10T10:48:43Z	open	unit-ecbf0589	system	SILENT	
+2026-12-10T10:48:36Z	open	unit-65abc873	system	FULL	
+2026-12-10T10:56:59Z	close	unit-bfc239fb	system	repaired	
+2026-12-10T11:47:06Z	outcome	unit-998581d7	fg-copy	outcome-json	2026-12-10T10:48:43Z
+2026-12-10T11:47:45Z	close	unit-998581d7	system	repaired	
+2026-12-10T12:02:46Z	close	unit-ecbf0589	system	repaired	
+2026-12-10T12:22:47Z	open	unit-adf1af41	system	FAILED	
+2026-12-10T12:33:27Z	outcome	unit-adf1af41	unknown	outcome-json	2026-12-10T12:22:47Z
+2026-12-10T12:33:27Z	outcome	unit-adf1af41	owner-57de4cf4	outcome-json	2026-12-10T12:22:47Z
+2026-12-10T12:36:28Z	close	unit-adf1af41	system	repaired	
+2026-12-10T13:52:52Z	open	unit-adf1af41	system	FAILED	
+2026-12-10T14:02:52Z	open	unit-40f76810	system	FAILED	
+2026-12-10T14:12:52Z	open	unit-2c53b83f	system	FAILED	
+2026-12-10T14:06:46Z	close	unit-adf1af41	system	repaired	
+2026-12-10T14:11:29Z	close	unit-40f76810	system	repaired	
+2026-12-10T14:22:52Z	open	unit-686f90e0	live	FAILED	
+2026-12-10T14:22:52Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-10T14:25:41Z	outcome	unit-f129fdd0	elsewhere	outcome-json	2026-12-10T14:22:52Z
+2026-12-10T14:26:07Z	close	unit-2c53b83f	system	repaired	
+2026-12-10T14:25:55Z	close	unit-686f90e0	live	repaired	
+2026-12-10T14:25:41Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-11T06:06:16Z	close	unit-e2a9712e	system	repaired	
+2026-12-11T10:57:36Z	open	unit-8d28e3d8	system	FAILED	
+2026-12-11T11:07:05Z	close	unit-8d28e3d8	system	repaired	
+2026-12-11T15:27:49Z	open	unit-f129fdd0	elsewhere	FAILED	
+2026-12-11T22:48:34Z	open	unit-8d28e3d8	system	FAILED	
+2026-12-11T22:56:46Z	close	unit-8d28e3d8	system	repaired	
+2026-12-11T23:28:42Z	close	unit-65abc873	system	repaired	
+2026-12-11T23:27:01Z	close	unit-f129fdd0	elsewhere	repaired	
+2026-12-12T01:58:50Z	open	unit-65abc873	system	FULL	
+2026-12-12T02:08:53Z	close	unit-65abc873	system	repaired	
+2026-12-11T22:25:50Z	outcome	unit-f129fdd0	unknown	outcome-json	2026-12-11T15:27:49Z
+2026-12-12T10:19:42Z	open	unit-65abc873	system	FULL	
+2026-12-12T10:29:44Z	close	unit-65abc873	system	repaired	
+2026-12-12T11:39:45Z	open	unit-65abc873	system	FULL	
+2026-12-12T11:49:48Z	close	unit-65abc873	system	repaired	
+2026-12-13T06:10:18Z	open	unit-e2a9712e	elsewhere	FAILED	
+2026-12-13T07:01:29Z	outcome	unit-e2a9712e	elsewhere	outcome-json	2026-12-13T06:10:18Z
+2026-12-13T08:50:22Z	open	unit-65abc873	system	FULL	
+2026-12-13T09:10:26Z	close	unit-65abc873	system	repaired	
+2026-12-13T09:40:24Z	open	unit-65abc873	system	FULL	
+2026-12-13T10:00:28Z	close	unit-65abc873	system	repaired	
+2026-12-13T12:10:30Z	open	unit-65abc873	system	FULL	
+2026-12-13T12:20:33Z	close	unit-65abc873	system	repaired	
+2026-12-13T12:50:32Z	open	unit-df4816f9	system	FAILED	
+2026-12-13T13:20:32Z	open	unit-65abc873	system	FULL	
+2026-12-13T13:13:47Z	close	unit-df4816f9	system	repaired	
+2026-12-13T13:52:08Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-13T13:20:32Z
+2026-12-13T13:55:25Z	outcome	unit-65abc873	kaggle	outcome-json	2026-12-13T13:20:32Z
+2026-12-13T14:10:37Z	close	unit-65abc873	system	repaired	
+2026-12-13T14:50:35Z	open	unit-65abc873	system	FULL	
+2026-12-13T14:53:35Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-13T14:50:35Z
+2026-12-13T15:18:18Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-13T14:50:35Z
+2026-12-13T15:20:37Z	close	unit-65abc873	system	repaired	
+2026-12-13T15:40:36Z	open	unit-65abc873	system	FULL	
+2026-12-13T15:50:40Z	close	unit-65abc873	system	repaired	
+2026-12-13T16:00:36Z	open	unit-65abc873	system	FULL	
+2026-12-13T16:00:47Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-13T16:00:36Z
+2026-12-13T16:10:40Z	close	unit-65abc873	system	repaired	
+2026-12-13T16:20:37Z	open	unit-65abc873	system	FULL	
+2026-12-13T16:40:40Z	open	unit-1d8eef99	system	FAILED	
+2026-12-13T16:41:57Z	outcome	unit-1d8eef99	elsewhere	outcome-json	2026-12-13T16:40:40Z
+2026-12-13T16:41:57Z	close	unit-1d8eef99	system	repaired	
+2026-12-13T16:52:56Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-13T16:20:37Z
+2026-12-13T16:55:13Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-13T16:20:37Z
+2026-12-13T17:00:44Z	close	unit-65abc873	system	repaired	
+2026-12-13T17:10:41Z	open	unit-1d8eef99	system	FAILED	
+2026-12-13T17:10:40Z	open	unit-65abc873	system	FULL	
+2026-12-13T17:11:59Z	close	unit-1d8eef99	system	repaired	
+2026-12-13T18:00:43Z	open	unit-24d9606a	system	FAILED	
+2026-12-13T18:00:43Z	open	unit-adf1af41	system	FAILED	
+2026-12-13T18:05:08Z	close	unit-24d9606a	system	repaired	
+2026-12-13T18:24:52Z	close	unit-adf1af41	system	repaired	
+2026-12-13T18:40:44Z	open	unit-adf1af41	system	FAILED	
+2026-12-13T19:10:46Z	open	unit-1d8eef99	system	FAILED	
+2026-12-13T19:25:46Z	outcome	unit-65abc873	kaggle	outcome-json	2026-12-13T17:10:40Z
+2026-12-13T19:26:18Z	close	unit-65abc873	system	repaired	
+2026-12-13T19:29:28Z	outcome	unit-adf1af41	kaggle	outcome-json	2026-12-13T18:40:44Z
+2026-12-13T19:31:10Z	outcome	unit-adf1af41	kaggle	outcome-json	2026-12-13T18:40:44Z
+2026-12-13T19:31:23Z	open	unit-65abc873	system	FULL	
+2026-12-13T19:31:10Z	close	unit-adf1af41	system	repaired	
+2026-12-13T19:33:25Z	outcome	unit-65abc873	kaggle	outcome-json	2026-12-13T19:31:23Z
+2026-12-13T19:33:35Z	close	unit-65abc873	system	repaired	
+2026-12-13T19:43:33Z	open	unit-65abc873	system	FULL	
+2026-12-13T21:04:50Z	close	unit-1d8eef99	system	repaired	
+2026-12-13T21:23:40Z	close	unit-65abc873	system	repaired	
+2026-12-13T21:43:38Z	open	unit-65abc873	system	FULL	
+2026-12-14T00:33:45Z	close	unit-65abc873	system	repaired	
+2026-12-14T02:33:45Z	open	unit-65abc873	system	FULL	
+2026-12-14T03:05:25Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-14T02:33:45Z
+2026-12-14T03:06:00Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-14T02:33:45Z
+2026-12-14T03:13:48Z	close	unit-65abc873	system	repaired	
+2026-12-14T06:13:51Z	open	unit-65abc873	system	FULL	
+2026-12-14T07:13:55Z	close	unit-65abc873	system	repaired	
+2026-12-14T07:33:52Z	open	unit-65abc873	system	FULL	
+2026-12-14T07:34:52Z	outcome	unit-e2a9712e	fg-copy	outcome-json	2026-12-13T06:10:18Z
+2026-12-14T07:34:52Z	close	unit-e2a9712e	elsewhere	repaired	
+2026-12-14T08:13:56Z	close	unit-65abc873	system	repaired	
+2026-12-14T10:43:58Z	open	unit-d6361dce	owner-2514e147	FAILED	
+2026-12-14T11:39:54Z	outcome	unit-d6361dce	fg-copy	outcome-json	2026-12-14T10:43:58Z
+2026-12-14T11:44:00Z	open	unit-cca919bd	system	FAILED	
+2026-12-14T12:04:00Z	open	unit-18edc0a1	system	FAILED	
+2026-12-14T12:10:13Z	close	unit-cca919bd	system	repaired	
+2026-12-14T12:04:44Z	close	unit-18edc0a1	system	repaired	
+2026-12-14T12:35:01Z	outcome	unit-d6361dce	elsewhere	outcome-json	2026-12-14T10:43:58Z
+2026-12-14T12:35:01Z	close	unit-d6361dce	owner-2514e147	repaired	
+2026-12-14T16:54:10Z	open	unit-65abc873	system	FULL	
+2026-12-14T17:27:32Z	outcome	unit-65abc873	elsewhere	outcome-json	2026-12-14T16:54:10Z
+2026-12-14T17:27:48Z	outcome	unit-65abc873	prior-runner	outcome-json	2026-12-14T16:54:10Z
+2026-12-14T17:44:13Z	open	unit-0f9c5761	system	FAILED	
+2026-12-14T17:50:01Z	close	unit-0f9c5761	system	repaired	
+2026-12-14T18:43:04Z	open	unit-062f53f5	system	SILENT	
+2026-12-14T18:43:04Z	open	unit-7599669f	system	FAILED	
+2026-12-14T18:43:04Z	open	unit-6323df42	system	FAILED	
+2026-12-14T18:43:04Z	open	unit-2c53b83f	system	SILENT	
+2026-12-14T18:52:00Z	close	unit-062f53f5	system	repaired	
+2026-12-14T18:43:36Z	close	unit-7599669f	system	repaired	
+2026-12-14T18:48:04Z	close	unit-6323df42	system	repaired	
+2026-12-14T18:52:12Z	close	unit-2c53b83f	system	repaired	
+2026-12-14T20:53:06Z	open	unit-f0a43a25	system	FAILED	
+2026-12-14T21:13:07Z	close	unit-65abc873	system	repaired	
+2026-12-14T21:26:14Z	open	unit-acda4cf9	system	REMOVED	
+2026-12-14T21:26:14Z	outcome	unit-acda4cf9	system	outcome-json	2026-12-14T21:26:14Z
+2026-12-14T21:33:06Z	open	unit-bc8420de	system	SILENT	
+2026-12-14T21:53:06Z	open	unit-65abc873	system	FULL	
+2026-12-14T21:51:25Z	close	unit-bc8420de	system	repaired	
+2026-12-14T22:03:08Z	close	unit-65abc873	system	repaired	
+2026-12-14T22:23:06Z	open	unit-65abc873	system	FULL	
+2026-12-14T22:33:08Z	close	unit-65abc873	system	repaired	
+2026-12-14T22:43:08Z	open	unit-c261f683	prwatch	FAILED	
+2026-12-14T22:53:09Z	open	unit-8d28e3d8	system	FAILED	
+2026-12-14T22:50:04Z	close	unit-c261f683	prwatch	repaired	
+2026-12-14T23:01:36Z	close	unit-8d28e3d8	system	repaired	
+2026-12-15T00:23:11Z	open	unit-54241364	system	FAILED	
+2026-12-15T01:05:47Z	close	unit-f0a43a25	system	repaired	
+2026-12-15T01:05:31Z	close	unit-54241364	system	repaired	
+2026-12-15T01:33:12Z	open	unit-1d8eef99	system	FAILED	
+2026-12-15T01:05:47Z	outcome	unit-f0a43a25	unknown	outcome-json	2026-12-14T20:53:06Z
+2026-12-15T01:05:31Z	outcome	unit-54241364	unknown	outcome-json	2026-12-15T00:23:11Z
+2026-12-15T02:23:16Z	open	unit-fb71cd70	system	FAILED	
+2026-12-15T02:39:36Z	close	unit-1d8eef99	system	repaired	
+2026-12-13T21:04:50Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-13T19:43:33Z
+2026-12-14T00:30:01Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-13T21:43:38Z
+2026-12-14T22:00:22Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-14T21:53:06Z
+2026-12-14T22:30:21Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-14T22:23:06Z
+2026-12-13T21:04:50Z	outcome	unit-1d8eef99	unknown	outcome-json	2026-12-13T19:10:46Z
+2026-12-15T03:11:40Z	outcome	unit-fb71cd70	elsewhere	outcome-json	2026-12-15T02:23:16Z
+2026-12-15T03:11:40Z	close	unit-fb71cd70	system	repaired	
+2026-12-15T03:53:20Z	open	unit-3dee3623	owner-4dec05e8	FAILED	
+2026-12-15T04:03:22Z	open	unit-1d8eef99	system	FAILED	
+2026-12-15T04:13:21Z	open	unit-65abc873	system	FULL	
+2026-12-15T04:23:21Z	open	unit-54500702	elsewhere	FAILED	
+2026-12-15T04:23:25Z	close	unit-65abc873	system	repaired	
+2026-12-15T04:23:38Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T04:13:21Z
+2026-12-15T04:29:54Z	outcome	unit-3dee3623	kaggle	outcome-json	2026-12-15T03:53:20Z
+2026-12-15T04:33:01Z	close	unit-3dee3623	owner-4dec05e8	repaired	
+2026-12-15T04:30:21Z	close	unit-1d8eef99	system	repaired	
+2026-12-15T04:40:59Z	outcome	unit-54500702	elsewhere	outcome-json	2026-12-15T04:23:21Z
+2026-12-15T04:42:59Z	close	unit-54500702	elsewhere	repaired	
+2026-12-15T05:13:24Z	open	unit-3dee3623	owner-4dec05e8	FAILED	
+2026-12-15T05:33:24Z	open	unit-1d8eef99	system	FAILED	
+2026-12-15T05:40:43Z	close	unit-1d8eef99	system	repaired	
+2026-12-15T05:40:43Z	outcome	unit-1d8eef99	elsewhere	outcome-json	2026-12-15T05:33:24Z
+2026-12-15T05:44:40Z	outcome	unit-3dee3623	elsewhere	outcome-json	2026-12-15T05:13:24Z
+2026-12-15T05:51:00Z	close	unit-3dee3623	owner-4dec05e8	repaired	
+2026-12-15T06:33:26Z	open	unit-1d8eef99	system	FAILED	
+2026-12-15T06:43:26Z	open	unit-65abc873	system	FULL	
+2026-12-15T07:00:08Z	close	unit-1d8eef99	system	repaired	
+2026-12-15T07:33:31Z	close	unit-65abc873	system	repaired	
+2026-12-15T07:43:27Z	open	unit-65abc873	system	FULL	
+2026-12-15T07:33:41Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T06:43:26Z
+2026-12-15T08:01:31Z	outcome	unit-65abc873	fg-copy	outcome-json	2026-12-15T07:43:27Z
+2026-12-15T08:03:32Z	close	unit-65abc873	system	repaired	
+2026-12-15T08:33:32Z	open	unit-65abc873	system	FULL	
+2026-12-15T13:23:43Z	open	unit-8414ffaa	system	FAILED	
+2026-12-15T13:33:45Z	close	unit-65abc873	system	repaired	
+2026-12-15T13:30:55Z	close	unit-8414ffaa	system	repaired	
+2026-12-15T13:34:59Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T08:33:32Z
+2026-12-15T13:53:43Z	open	unit-65abc873	system	FULL	
+2026-12-15T18:03:54Z	close	unit-65abc873	system	repaired	
+2026-12-15T18:05:44Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T13:53:43Z
+2026-12-15T18:53:56Z	open	unit-8414ffaa	system	FAILED	
+2026-12-15T19:00:36Z	close	unit-8414ffaa	system	repaired	
+2026-12-15T20:03:55Z	open	unit-998581d7	system	FAILED	
+2026-12-15T20:13:18Z	close	unit-998581d7	system	repaired	
+2026-12-15T20:23:56Z	open	unit-1781d5f4	system	FAILED	
+2026-12-15T20:23:56Z	open	unit-f578b266	system	FAILED	
+2026-12-15T20:23:54Z	open	unit-a34c6709	system	DOWN	
+2026-12-15T20:23:54Z	open	unit-b91def12	main	DOWN	
+2026-12-15T20:23:54Z	open	unit-a6ef93a7	owner-8d2ac8b5	DOWN	
+2026-12-15T20:32:09Z	close	unit-1781d5f4	system	repaired	
+2026-12-15T20:34:00Z	close	unit-a34c6709	system	repaired	
+2026-12-15T20:34:00Z	close	unit-b91def12	main	repaired	
+2026-12-15T20:43:56Z	open	unit-ecbf0589	system	FAILED	
+2026-12-15T20:53:56Z	open	unit-40f76810	system	FAILED	
+2026-12-15T20:54:04Z	close	unit-a6ef93a7	owner-8d2ac8b5	repaired	
+2026-12-15T20:53:40Z	close	unit-ecbf0589	system	repaired	
+2026-12-15T21:02:04Z	close	unit-40f76810	system	repaired	
+2026-12-15T21:13:56Z	open	unit-54241364	system	FAILED	
+2026-12-15T21:23:49Z	close	unit-54241364	system	repaired	
+2026-12-15T21:37:12Z	outcome	unit-f578b266	fg-copy	outcome-json	2026-12-15T20:23:56Z
+2026-12-15T21:37:12Z	outcome	unit-f578b266	kaggle	outcome-json	2026-12-15T20:23:56Z
+2026-12-15T21:37:12Z	outcome	unit-f578b266	elsewhere	outcome-json	2026-12-15T20:23:56Z
+2026-12-15T21:37:12Z	close	unit-f578b266	system	repaired	
+2026-12-15T21:53:58Z	open	unit-ecbf0589	system	FAILED	
+2026-12-15T22:03:41Z	close	unit-ecbf0589	system	repaired	
+2026-12-15T22:24:06Z	open	unit-65abc873	system	FULL	
+2026-12-15T22:34:13Z	close	unit-65abc873	system	repaired	
+2026-12-15T22:35:12Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T22:24:06Z
+2026-12-15T23:44:10Z	open	unit-c261f683	prwatch	FAILED	
+2026-12-15T23:44:08Z	open	unit-65abc873	system	FULL	
+2026-12-15T23:50:11Z	close	unit-c261f683	prwatch	repaired	
+2026-12-15T23:59:42Z	outcome	unit-f578b266	prior-runner	outcome-json	2026-12-15T20:23:56Z
+2026-12-16T00:04:10Z	open	unit-1d8eef99	system	FAILED	
+2026-12-16T00:04:13Z	close	unit-65abc873	system	repaired	
+2026-12-16T00:05:25Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-15T23:44:08Z
+2026-12-16T00:24:09Z	open	unit-65abc873	system	FULL	
+2026-12-16T00:34:16Z	close	unit-65abc873	system	repaired	
+2026-12-16T00:44:09Z	open	unit-65abc873	system	FULL	
+2026-12-16T00:52:56Z	outcome	unit-f578b266	fg-copy	outcome-json	2026-12-15T20:23:56Z
+2026-12-16T01:35:01Z	close	unit-1d8eef99	system	repaired	
+2026-12-16T02:14:14Z	open	unit-4af18cdd	system	FAILED	
+2026-12-16T02:24:18Z	close	unit-65abc873	system	repaired	
+2026-12-16T02:25:25Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-16T00:44:09Z
+2026-12-16T02:41:53Z	close	unit-4af18cdd	system	repaired	
+2026-12-16T03:34:21Z	open	unit-c261f683	prwatch	FAILED	
+2026-12-16T03:54:19Z	open	unit-8414ffaa	system	FAILED	
+2026-12-16T03:50:06Z	close	unit-c261f683	prwatch	repaired	
+2026-12-16T04:08:33Z	close	unit-8414ffaa	system	repaired	
+2026-12-16T05:24:22Z	open	unit-42278085	system	FAILED	
+2026-12-16T05:50:55Z	close	unit-42278085	system	repaired	
+2026-12-16T06:34:21Z	open	unit-e2a9712e	elsewhere	FAILED	
+2026-12-16T09:24:29Z	open	unit-f0a43a25	system	FAILED	
+2026-12-16T11:54:54Z	close	unit-f0a43a25	system	repaired	
+2026-12-16T13:44:39Z	open	unit-4af18cdd	system	FAILED	
+2026-12-16T14:12:10Z	close	unit-4af18cdd	system	repaired	
+2026-12-16T12:19:28Z	outcome	unit-f578b266	prior-runner	outcome-json	2026-12-15T20:23:56Z
+2026-12-16T16:24:44Z	open	unit-34f040c2	owner-73dff70e	FAILED	
+2026-12-16T16:44:44Z	open	unit-f0a43a25	system	FAILED	
+2026-12-16T17:24:46Z	open	unit-65abc873	system	FULL	
+2026-12-16T17:17:33Z	close	unit-34f040c2	owner-73dff70e	repaired	
+2026-12-16T17:34:49Z	close	unit-65abc873	system	repaired	
+2026-12-16T17:35:41Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-16T17:24:46Z
+2026-12-16T16:19:32Z	outcome	unit-f578b266	prior-runner	outcome-json	2026-12-15T20:23:56Z
+2026-12-16T19:16:56Z	close	unit-f0a43a25	system	repaired	
+2026-12-16T20:54:56Z	open	unit-05f9bc84	system	FAILED	
+2026-12-16T21:10:06Z	close	unit-05f9bc84	system	repaired	
+2026-12-17T01:04:59Z	open	unit-65abc873	system	FULL	
+2026-12-17T01:25:02Z	open	unit-fb71cd70	system	FAILED	
+2026-12-17T02:05:05Z	open	unit-e4eb129b	system	FAILED	
+2026-12-17T03:55:10Z	close	unit-65abc873	system	repaired	
+2026-12-17T03:55:39Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-17T01:04:59Z
+2026-12-17T06:22:08Z	close	unit-e4eb129b	system	repaired	
+2026-12-17T06:55:16Z	open	unit-e4eb129b	system	FAILED	
+2026-12-17T07:05:16Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-17T07:02:37Z	close	unit-e4eb129b	system	repaired	
+2026-12-17T07:15:14Z	open	unit-65abc873	system	FULL	
+2026-12-17T07:14:09Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-17T07:18:55Z	open	unit-062f53f5	system	SILENT	
+2026-12-17T07:18:55Z	open	unit-7599669f	system	FAILED	
+2026-12-17T07:18:55Z	open	unit-6323df42	system	FAILED	
+2026-12-17T07:18:55Z	open	unit-2c53b83f	system	SILENT	
+2026-12-17T07:21:08Z	close	unit-7599669f	system	repaired	
+2026-12-17T07:26:06Z	close	unit-6323df42	system	repaired	
+2026-12-17T07:38:43Z	close	unit-062f53f5	system	repaired	
+2026-12-17T07:41:50Z	open	unit-062f53f5	system	SILENT	
+2026-12-17T07:41:50Z	open	unit-7599669f	system	FAILED	
+2026-12-17T07:41:50Z	open	unit-6323df42	system	FAILED	
+2026-12-17T07:51:47Z	open	unit-afd22aa8	owner-0ea76d8f	DOWN	
+2026-12-17T07:51:54Z	close	unit-65abc873	system	repaired	
+2026-12-17T07:52:47Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-17T07:15:14Z
+2026-12-17T08:01:48Z	open	unit-1d8eef99	system	FAILED	
+2026-12-17T08:01:02Z	close	unit-062f53f5	system	repaired	
+2026-12-17T08:01:48Z	close	unit-7599669f	system	repaired	
+2026-12-17T08:12:14Z	outcome	unit-2c53b83f	fg-copy	outcome-json	2026-12-17T07:18:55Z
+2026-12-17T08:13:08Z	outcome	unit-6323df42	fg-copy	outcome-json	2026-12-17T07:41:50Z
+2026-12-17T08:21:13Z	close	unit-2c53b83f	system	repaired	
+2026-12-17T08:18:08Z	close	unit-6323df42	system	repaired	
+2026-12-17T08:22:13Z	outcome	unit-afd22aa8	fg-copy	outcome-json	2026-12-17T07:51:47Z
+2026-12-17T08:35:01Z	outcome	unit-1d8eef99	fg-copy	outcome-json	2026-12-17T08:01:48Z
+2026-12-17T08:35:01Z	close	unit-1d8eef99	system	repaired	
+2026-12-17T08:51:51Z	open	unit-facabaf5	system	FAILED	
+2026-12-17T08:51:49Z	open	unit-65abc873	system	FULL	
+2026-12-17T09:07:34Z	outcome	unit-fb71cd70	fg-copy	outcome-json	2026-12-17T01:25:02Z
+2026-12-17T09:07:28Z	close	unit-fb71cd70	system	repaired	
+2026-12-17T09:22:07Z	outcome	unit-facabaf5	fg-copy	outcome-json	2026-12-17T08:51:51Z
+2026-12-17T09:22:07Z	close	unit-facabaf5	system	repaired	
+2026-12-17T10:01:50Z	open	unit-f1859d3a	owner-49a25f9f	FAILED	
+2026-12-17T10:11:53Z	close	unit-65abc873	system	repaired	
+2026-12-17T10:10:37Z	close	unit-f1859d3a	owner-49a25f9f	repaired	
+2026-12-17T10:13:17Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-17T08:51:49Z
+2026-12-17T05:04:28Z	outcome	unit-f0a43a25	kaggle	outcome-json	2026-12-16T16:44:44Z
+2026-12-17T03:56:47Z	outcome	unit-34f040c2	kaggle	outcome-json	2026-12-16T16:24:44Z
+2026-12-17T10:17:18Z	outcome	unit-fb71cd70	kaggle	outcome-json	2026-12-17T01:25:02Z
+2026-12-17T10:20:44Z	outcome	unit-2c53b83f	kaggle	outcome-json	2026-12-17T07:18:55Z
+2026-12-17T10:18:22Z	outcome	unit-6323df42	kaggle	outcome-json	2026-12-17T07:41:50Z
+2026-12-17T09:22:07Z	outcome	unit-facabaf5	kaggle	outcome-json	2026-12-17T08:51:51Z
+2026-12-17T10:41:55Z	close	unit-afd22aa8	owner-0ea76d8f	repaired	
+2026-12-17T11:41:54Z	open	unit-65abc873	system	FULL	
+2026-12-17T12:12:01Z	close	unit-65abc873	system	repaired	
+2026-12-17T12:13:34Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-17T11:41:54Z
+2026-12-17T12:31:57Z	open	unit-054e1dc0	system	FAILED	
+2026-12-17T13:32:47Z	outcome	unit-054e1dc0	fg-copy	outcome-json	2026-12-17T12:31:57Z
+2026-12-17T13:32:41Z	close	unit-054e1dc0	system	repaired	
+2026-12-17T13:51:58Z	open	unit-65abc873	system	FULL	
+2026-12-17T14:02:03Z	close	unit-65abc873	system	repaired	
+2026-12-17T14:03:50Z	outcome	unit-65abc873	unknown	outcome-json	2026-12-17T13:51:58Z
+2026-12-17T08:12:09Z	outcome	unit-2c53b83f	automatic	outcome-json	2026-12-17T07:18:55Z
+2026-12-17T08:13:08Z	outcome	unit-6323df42	automatic	outcome-json	2026-12-17T07:41:50Z
+2026-12-17T11:13:50Z	outcome	unit-afd22aa8	automatic	outcome-json	2026-12-17T07:51:47Z
+2026-12-17T08:35:01Z	outcome	unit-1d8eef99	automatic	outcome-json	2026-12-17T08:01:48Z
+2026-12-17T09:22:07Z	outcome	unit-facabaf5	automatic	outcome-json	2026-12-17T08:51:51Z
+2026-12-17T13:32:41Z	outcome	unit-054e1dc0	automatic	outcome-json	2026-12-17T12:31:57Z
+2026-12-17T16:02:03Z	open	unit-1ebcc2e2	community	FAILED	
+2026-12-17T16:02:03Z	open	unit-1ba0a6dd	owner-1db147fa	FAILED	
+2026-12-17T16:10:02Z	close	unit-1ebcc2e2	community	repaired	
+2026-12-17T16:02:42Z	close	unit-1ba0a6dd	owner-1db147fa	repaired	
